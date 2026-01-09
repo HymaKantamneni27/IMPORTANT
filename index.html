@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hyma Kantamneni | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: #cbd5f5;
+    }
+    .nav-buttons button {
+      margin: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      background: #2563eb;
+      color: white;
+    }
+    section {
+      display: none;
+      padding: 4rem 10%;
+      background: #020617;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid #2563eb;
+      display: inline-block;
+    }
+    .card {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #020617;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Hyma Kantamneni</h1>
+  <p>Master’s Student in Computer Science | Aspiring Software Engineer</p>
+  <div class="nav-buttons">
+    <button onclick="showSection('about')">About</button>
+    <button onclick="showSection('skills')">Skills</button>
+    <button onclick="showSection('projects')">Projects</button>
+    <button onclick="showSection('contact')">Contact</button>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Master’s student in Computer Science at UNC Charlotte with a strong academic background and hands-on
+    experience in web development and machine learning. I enjoy solving real-world problems through clean,
+    efficient code and am actively seeking internship opportunities to gain industry exposure.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card"><strong>Programming:</strong> C, Python, Java, HTML, CSS, SQL</div>
+  <div class="card"><strong>Tools:</strong> Git, VS Code, Jupyter Notebook, TensorFlow, Keras, PyCharm, MySQL</div>
+  <div class="card"><strong>Core Areas:</strong> Web Development, Machine Learning Basics, Data Structures & Algorithms</div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Brain Stroke Prediction using CNN</h3>
+    <p>Developed a Convolutional Neural Network model to predict stroke risk. Performed data preprocessing,
+       model training, evaluation, and optimization using Python and deep learning libraries.</p>
+    <p><strong>Tech Stack:</strong> Python, CNN, TensorFlow, Keras</p>
+  </div>
+
+  <div class="card">
+    <h3>Personal Portfolio Website</h3>
+    <p>Designed and developed a responsive personal portfolio website to showcase skills, projects, and contact
+       information with a clean UI.</p>
+    <p><strong>Tech Stack:</strong> HTML, CSS</p>
+  </div>
+
+  <div class="card">
+    <h3>Online Event Registration Form</h3>
+    <p>Created an online event registration form with built-in client-side validation to ensure accurate and
+       complete user input.</p>
+    <p><strong>Tech Stack:</strong> HTML, CSS</p>
+  </div>
+
+  <div class="card">
+    <h3>Resume Analyzer using NLP</h3>
+    <p>Built an NLP-based system that extracts skills from resumes and evaluates relevance against job
+       descriptions using text similarity techniques.</p>
+    <p><strong>Tech Stack:</strong> Python, NLP</p>
+  </div>
+
+  <div class="card">
+    <h3>Expense Tracker</h3>
+    <p>Developed a full-stack expense tracker application with user authentication, persistent data storage,
+       and visual analytics for tracking expenses.</p>
+    <p><strong>Tech Stack:</strong> Python, SQL, Web Technologies</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">📧 Email: hkantamn@charlotte.edu</div>
+  <div class="card">📞 Phone: +1 919 257 1351</div>
+  <div class="card">🔗 LinkedIn: <a href="https://www.linkedin.com/in/hyma-kantamneni-0a9980265" target="_blank" style="color:#60a5fa">View Profile</a></div>
+</section>
+
+<footer>
+  © 2026 Hyma Kantamneni | Portfolio
+</footer>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('section').forEach(sec => sec.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+    window.scrollTo(0, document.getElementById(id).offsetTop);
+  }
+</script>
+
+</body>
+</html>
